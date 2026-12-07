@@ -16,7 +16,7 @@
     "@types/node": "26.6.11",
     "husky": "9.1.7",
     "lerna": "10.1.3",
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   },
   "workspaces": [
     "./packages/*"
