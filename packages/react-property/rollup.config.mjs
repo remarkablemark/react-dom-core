@@ -7,7 +7,7 @@ import { fileURLToPath } from 'url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 export default {
-  input: 'src/index.js',
+  input: 'src/index.ts',
 
   output: {
     file: 'lib/index.js',

@@ -1,4 +1,3 @@
-// @flow
 const {
   CAMELCASE,
   SAME,
@@ -15,8 +14,6 @@ const ATTRIBUTE_NAME_CHAR =
  * Checks whether a property name is a custom attribute.
  *
  * @see https://github.com/facebook/react/blob/15-stable/src/renderers/dom/shared/HTMLDOMPropertyConfig.js#L23-L25
- *
- * @type {(attribute: string) => boolean}
  */
 export const isCustomAttribute: (attribute: string) => boolean =
   RegExp.prototype.test.bind(
@@ -35,19 +32,18 @@ export {
   OVERLOADED_BOOLEAN,
   NUMERIC,
   POSITIVE_NUMERIC,
+
   /**
    * @type {(name: string) => PropertyInfo | null}
    */
   getPropertyInfo
 } from 'react-dom/src/shared/DOMProperty';
 
-/**
- * @type {Record<string, string>}
- */
 export const possibleStandardNames: Record<string, string> = Object.keys(
   possibleStandardNamesOptimized
 ).reduce((accumulator, standardName) => {
   const propName = possibleStandardNamesOptimized[standardName];
+
   if (propName === SAME) {
     accumulator[standardName] = standardName;
   } else if (propName === CAMELCASE) {
@@ -55,5 +51,6 @@ export const possibleStandardNames: Record<string, string> = Object.keys(
   } else {
     accumulator[standardName] = propName;
   }
+
   return accumulator;
 }, {});
