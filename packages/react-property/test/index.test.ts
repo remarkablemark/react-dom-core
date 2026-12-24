@@ -31,6 +31,10 @@ describe('getPropertyInfo', () => {
     expect(getPropertyInfo('inert')).toMatchSnapshot();
   });
 
+  it('gets info for credentialless HTML boolean attribute', () => {
+    expect(getPropertyInfo('credentialless')).toMatchSnapshot();
+  });
+
   it('gets info for DOM property', () => {
     expect(getPropertyInfo('checked')).toMatchSnapshot();
   });

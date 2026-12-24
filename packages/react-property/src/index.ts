@@ -98,6 +98,16 @@ function PropertyInfoRecord(
 }
 
 const EXTRA_PROPERTIES = {
+  credentialless: PropertyInfoRecord(
+    'credentialless',
+    BOOLEAN,
+    false,
+    'credentialless',
+    null,
+    false,
+    false
+  ),
+
   inert: PropertyInfoRecord(
     'inert',
     BOOLEAN,

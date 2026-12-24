@@ -110,6 +110,19 @@ PropertyInfoRecord$1 {
 }
 `;
 
+exports[`getPropertyInfo > gets info for credentialless HTML boolean attribute 1`] = `
+{
+  "acceptsBooleans": true,
+  "attributeName": "credentialless",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "credentialless",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 3,
+}
+`;
+
 exports[`getPropertyInfo > gets info for different name attribute 1`] = `
 PropertyInfoRecord$1 {
   "acceptsBooleans": false,
