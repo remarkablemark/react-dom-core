@@ -98,6 +98,16 @@ function PropertyInfoRecord(
 }
 
 const EXTRA_PROPERTIES = {
+  blocking: PropertyInfoRecord(
+    'blocking',
+    STRING,
+    false,
+    'blocking',
+    null,
+    false,
+    false
+  ),
+
   credentialless: PropertyInfoRecord(
     'credentialless',
     BOOLEAN,
@@ -108,11 +118,81 @@ const EXTRA_PROPERTIES = {
     false
   ),
 
+  decode: PropertyInfoRecord(
+    'decode',
+    STRING,
+    false,
+    'decode',
+    null,
+    false,
+    false
+  ),
+
+  fetchpriority: PropertyInfoRecord(
+    'fetchpriority',
+    STRING,
+    false,
+    'fetchpriority',
+    null,
+    false,
+    false
+  ),
+
+  importance: PropertyInfoRecord(
+    'importance',
+    STRING,
+    false,
+    'importance',
+    null,
+    false,
+    false
+  ),
+
   inert: PropertyInfoRecord(
     'inert',
     BOOLEAN,
     false,
     'inert',
+    null,
+    false,
+    false
+  ),
+
+  loading: PropertyInfoRecord(
+    'loading',
+    STRING,
+    false,
+    'loading',
+    null,
+    false,
+    false
+  ),
+
+  popover: PropertyInfoRecord(
+    'popover',
+    BOOLEAN,
+    false,
+    'popover',
+    null,
+    false,
+    false
+  ),
+
+  popovertarget: PropertyInfoRecord(
+    'popovertarget',
+    STRING,
+    false,
+    'popovertarget',
+    null,
+    false,
+    false
+  ),
+
+  popovertargetaction: PropertyInfoRecord(
+    'popovertargetaction',
+    STRING,
+    false,
+    'popovertargetaction',
     null,
     false,
     false

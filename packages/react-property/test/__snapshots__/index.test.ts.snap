@@ -110,6 +110,19 @@ PropertyInfoRecord$1 {
 }
 `;
 
+exports[`getPropertyInfo > gets info for blocking attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "blocking",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "blocking",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
+}
+`;
+
 exports[`getPropertyInfo > gets info for credentialless HTML boolean attribute 1`] = `
 {
   "acceptsBooleans": true,
@@ -120,6 +133,19 @@ exports[`getPropertyInfo > gets info for credentialless HTML boolean attribute 1
   "removeEmptyString": false,
   "sanitizeURL": false,
   "type": 3,
+}
+`;
+
+exports[`getPropertyInfo > gets info for decode attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "decode",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "decode",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
 }
 `;
 
@@ -162,6 +188,32 @@ PropertyInfoRecord$1 {
 }
 `;
 
+exports[`getPropertyInfo > gets info for fetchpriority attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "fetchpriority",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "fetchpriority",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
+}
+`;
+
+exports[`getPropertyInfo > gets info for importance attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "importance",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "importance",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
+}
+`;
+
 exports[`getPropertyInfo > gets info for inert HTML boolean attribute 1`] = `
 {
   "acceptsBooleans": true,
@@ -172,6 +224,58 @@ exports[`getPropertyInfo > gets info for inert HTML boolean attribute 1`] = `
   "removeEmptyString": false,
   "sanitizeURL": false,
   "type": 3,
+}
+`;
+
+exports[`getPropertyInfo > gets info for loading attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "loading",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "loading",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
+}
+`;
+
+exports[`getPropertyInfo > gets info for popover boolean attribute 1`] = `
+{
+  "acceptsBooleans": true,
+  "attributeName": "popover",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "popover",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 3,
+}
+`;
+
+exports[`getPropertyInfo > gets info for popovertarget attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "popovertarget",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "popovertarget",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
+}
+`;
+
+exports[`getPropertyInfo > gets info for popovertargetaction attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "popovertargetaction",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "popovertargetaction",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
 }
 `;
 
