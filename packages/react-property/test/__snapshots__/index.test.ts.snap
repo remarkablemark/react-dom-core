@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`getPropertyInfo gets for overloaded boolean 1`] = `
+exports[`getPropertyInfo > gets for overloaded boolean 1`] = `
 PropertyInfoRecord {
   "acceptsBooleans": true,
   "attributeName": "capture",
@@ -13,7 +13,7 @@ PropertyInfoRecord {
 }
 `;
 
-exports[`getPropertyInfo gets info for DOM property 1`] = `
+exports[`getPropertyInfo > gets info for DOM property 1`] = `
 PropertyInfoRecord {
   "acceptsBooleans": true,
   "attributeName": "checked",
@@ -26,7 +26,7 @@ PropertyInfoRecord {
 }
 `;
 
-exports[`getPropertyInfo gets info for HTML attribute that must be a number 1`] = `
+exports[`getPropertyInfo > gets info for HTML attribute that must be a number 1`] = `
 PropertyInfoRecord {
   "acceptsBooleans": false,
   "attributeName": "rowspan",
@@ -39,7 +39,7 @@ PropertyInfoRecord {
 }
 `;
 
-exports[`getPropertyInfo gets info for HTML attribute that must be a positive number 1`] = `
+exports[`getPropertyInfo > gets info for HTML attribute that must be a positive number 1`] = `
 PropertyInfoRecord {
   "acceptsBooleans": false,
   "attributeName": "cols",
@@ -52,7 +52,7 @@ PropertyInfoRecord {
 }
 `;
 
-exports[`getPropertyInfo gets info for HTML boolean attribute 1`] = `
+exports[`getPropertyInfo > gets info for HTML boolean attribute 1`] = `
 PropertyInfoRecord {
   "acceptsBooleans": true,
   "attributeName": "allowfullscreen",
@@ -65,13 +65,13 @@ PropertyInfoRecord {
 }
 `;
 
-exports[`getPropertyInfo gets info for SVG attribute that need special casing 1`] = `null`;
+exports[`getPropertyInfo > gets info for SVG attribute that need special casing 1`] = `null`;
 
-exports[`getPropertyInfo gets info for SVG attribute with the xlink namespace 1`] = `null`;
+exports[`getPropertyInfo > gets info for SVG attribute with the xlink namespace 1`] = `null`;
 
-exports[`getPropertyInfo gets info for SVG attribute with the xml namespace 1`] = `null`;
+exports[`getPropertyInfo > gets info for SVG attribute with the xml namespace 1`] = `null`;
 
-exports[`getPropertyInfo gets info for attribute that exists both in HTML and SVG 1`] = `
+exports[`getPropertyInfo > gets info for attribute that exists both in HTML and SVG 1`] = `
 PropertyInfoRecord {
   "acceptsBooleans": false,
   "attributeName": "tabindex",
@@ -84,7 +84,7 @@ PropertyInfoRecord {
 }
 `;
 
-exports[`getPropertyInfo gets info for attributes that accept URLs 1`] = `
+exports[`getPropertyInfo > gets info for attributes that accept URLs 1`] = `
 PropertyInfoRecord {
   "acceptsBooleans": false,
   "attributeName": "xlink:href",
@@ -97,7 +97,7 @@ PropertyInfoRecord {
 }
 `;
 
-exports[`getPropertyInfo gets info for attributes that accept URLs 2`] = `
+exports[`getPropertyInfo > gets info for attributes that accept URLs 2`] = `
 PropertyInfoRecord {
   "acceptsBooleans": false,
   "attributeName": "src",
@@ -110,7 +110,7 @@ PropertyInfoRecord {
 }
 `;
 
-exports[`getPropertyInfo gets info for different name attribute 1`] = `
+exports[`getPropertyInfo > gets info for different name attribute 1`] = `
 PropertyInfoRecord {
   "acceptsBooleans": false,
   "attributeName": "accept-charset",
@@ -123,7 +123,7 @@ PropertyInfoRecord {
 }
 `;
 
-exports[`getPropertyInfo gets info for enumerated HTML attribute 1`] = `
+exports[`getPropertyInfo > gets info for enumerated HTML attribute 1`] = `
 PropertyInfoRecord {
   "acceptsBooleans": true,
   "attributeName": "contenteditable",
@@ -136,7 +136,7 @@ PropertyInfoRecord {
 }
 `;
 
-exports[`getPropertyInfo gets info for enumerated SVG attribute 1`] = `
+exports[`getPropertyInfo > gets info for enumerated SVG attribute 1`] = `
 PropertyInfoRecord {
   "acceptsBooleans": true,
   "attributeName": "autoReverse",
@@ -149,7 +149,7 @@ PropertyInfoRecord {
 }
 `;
 
-exports[`getPropertyInfo gets info for reserved prop 1`] = `
+exports[`getPropertyInfo > gets info for reserved prop 1`] = `
 PropertyInfoRecord {
   "acceptsBooleans": false,
   "attributeName": "children",

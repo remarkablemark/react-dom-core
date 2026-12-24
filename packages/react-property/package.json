@@ -9,8 +9,8 @@
     "lint": "eslint .",
     "lint:fix": "npm run lint -- --fix",
     "prepublishOnly": "npm run lint && npm run build && npm test",
-    "test": "jest --coverage --ci",
-    "test:watch": "jest --watch"
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "repository": {
     "type": "git",
@@ -37,14 +37,15 @@
     "@eslint/js": "10.0.1",
     "@rollup/plugin-alias": "6.1.0",
     "@rollup/plugin-sucrase": "5.2.0",
+    "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.17.0",
     "eslint-plugin-prettier": "5.5.7",
     "globals": "17.15.1",
-    "jest": "30.5.2",
     "prettier": "3.10.3",
     "rollup": "5.2.1",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.77.0"
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
   },
   "license": "MIT"
 }

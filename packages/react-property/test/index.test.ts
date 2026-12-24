@@ -1,12 +1,9 @@
-const possibleStandardNamesOriginal = require('../lib/possibleStandardNames');
-const {
-  getPropertyInfo,
-  isCustomAttribute,
-  possibleStandardNames
-} = require('..');
+/// <reference types="vitest/globals" />
+import possibleStandardNamesOriginal from '../lib/possibleStandardNames';
+import { getPropertyInfo, isCustomAttribute, possibleStandardNames } from '..';
 
 describe('getPropertyInfo', () => {
-  it.each([undefined, null])('returns null for %p', (attribute) => {
+  it.each([undefined, null])('returns null for %s', (attribute) => {
     expect(getPropertyInfo(attribute)).toBe(null);
   });
 
@@ -71,8 +68,8 @@ describe('getPropertyInfo', () => {
 describe('isCustomAttribute', () => {
   it.each([
     // expected, attribute
-    [false, undefined],
-    [false, null],
+    [false, undefined as unknown as string],
+    [false, null as unknown as string],
     [false, ''],
     [false, 'dataaria'],
     [false, 'aria'],
@@ -83,7 +80,7 @@ describe('isCustomAttribute', () => {
     [true, 'data-'],
     [true, 'data-foo'],
     [false, 'data-foo="bar"']
-  ])('returns %j for %j', (expected, attribute) => {
+  ])('returns %s for %s', (expected, attribute) => {
     expect(isCustomAttribute(attribute)).toBe(expected);
   });
 });
