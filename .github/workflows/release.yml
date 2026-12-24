@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       dry-run:
-        description: 'Dry run? (Set to false for wet run)'
+        description: 'Dry run? (uncheck for wet run)'
         required: true
         type: boolean
         default: true
