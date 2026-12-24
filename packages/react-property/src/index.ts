@@ -32,7 +32,6 @@ export {
   OVERLOADED_BOOLEAN,
   NUMERIC,
   POSITIVE_NUMERIC,
-
   /**
    * @type {(name: string) => PropertyInfo | null}
    */
