@@ -71,7 +71,3 @@ Tests packages.
 ### `npm run release`
 
 Releases and publishes packages.
-
-## License
-
-MIT
