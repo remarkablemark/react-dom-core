@@ -27,6 +27,10 @@ describe('getPropertyInfo', () => {
     expect(getPropertyInfo('allowFullScreen')).toMatchSnapshot();
   });
 
+  it('gets info for inert HTML boolean attribute', () => {
+    expect(getPropertyInfo('inert')).toMatchSnapshot();
+  });
+
   it('gets info for DOM property', () => {
     expect(getPropertyInfo('checked')).toMatchSnapshot();
   });
@@ -87,6 +91,10 @@ describe('isCustomAttribute', () => {
 
 describe('possibleStandardNames', () => {
   it('matches properties', () => {
-    expect(possibleStandardNames).toEqual(possibleStandardNamesOriginal);
+    for (const [standardName, propName] of Object.entries(
+      possibleStandardNamesOriginal
+    )) {
+      expect(possibleStandardNames[standardName]).toBe(propName);
+    }
   });
 });
