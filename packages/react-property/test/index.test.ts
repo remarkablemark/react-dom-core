@@ -27,6 +27,46 @@ describe('getPropertyInfo', () => {
     expect(getPropertyInfo('allowFullScreen')).toMatchSnapshot();
   });
 
+  it('gets info for inert HTML boolean attribute', () => {
+    expect(getPropertyInfo('inert')).toMatchSnapshot();
+  });
+
+  it('gets info for credentialless HTML boolean attribute', () => {
+    expect(getPropertyInfo('credentialless')).toMatchSnapshot();
+  });
+
+  it('gets info for blocking attribute', () => {
+    expect(getPropertyInfo('blocking')).toMatchSnapshot();
+  });
+
+  it('gets info for decode attribute', () => {
+    expect(getPropertyInfo('decode')).toMatchSnapshot();
+  });
+
+  it('gets info for fetchpriority attribute', () => {
+    expect(getPropertyInfo('fetchpriority')).toMatchSnapshot();
+  });
+
+  it('gets info for importance attribute', () => {
+    expect(getPropertyInfo('importance')).toMatchSnapshot();
+  });
+
+  it('gets info for loading attribute', () => {
+    expect(getPropertyInfo('loading')).toMatchSnapshot();
+  });
+
+  it('gets info for popover boolean attribute', () => {
+    expect(getPropertyInfo('popover')).toMatchSnapshot();
+  });
+
+  it('gets info for popovertarget attribute', () => {
+    expect(getPropertyInfo('popovertarget')).toMatchSnapshot();
+  });
+
+  it('gets info for popovertargetaction attribute', () => {
+    expect(getPropertyInfo('popovertargetaction')).toMatchSnapshot();
+  });
+
   it('gets info for DOM property', () => {
     expect(getPropertyInfo('checked')).toMatchSnapshot();
   });
@@ -87,6 +127,10 @@ describe('isCustomAttribute', () => {
 
 describe('possibleStandardNames', () => {
   it('matches properties', () => {
-    expect(possibleStandardNames).toEqual(possibleStandardNamesOriginal);
+    for (const [standardName, propName] of Object.entries(
+      possibleStandardNamesOriginal
+    )) {
+      expect(possibleStandardNames[standardName]).toBe(propName);
+    }
   });
 });

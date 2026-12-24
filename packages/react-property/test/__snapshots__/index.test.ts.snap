@@ -1,7 +1,7 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`getPropertyInfo > gets for overloaded boolean 1`] = `
-PropertyInfoRecord {
+PropertyInfoRecord$1 {
   "acceptsBooleans": true,
   "attributeName": "capture",
   "attributeNamespace": null,
@@ -14,7 +14,7 @@ PropertyInfoRecord {
 `;
 
 exports[`getPropertyInfo > gets info for DOM property 1`] = `
-PropertyInfoRecord {
+PropertyInfoRecord$1 {
   "acceptsBooleans": true,
   "attributeName": "checked",
   "attributeNamespace": null,
@@ -27,7 +27,7 @@ PropertyInfoRecord {
 `;
 
 exports[`getPropertyInfo > gets info for HTML attribute that must be a number 1`] = `
-PropertyInfoRecord {
+PropertyInfoRecord$1 {
   "acceptsBooleans": false,
   "attributeName": "rowspan",
   "attributeNamespace": null,
@@ -40,7 +40,7 @@ PropertyInfoRecord {
 `;
 
 exports[`getPropertyInfo > gets info for HTML attribute that must be a positive number 1`] = `
-PropertyInfoRecord {
+PropertyInfoRecord$1 {
   "acceptsBooleans": false,
   "attributeName": "cols",
   "attributeNamespace": null,
@@ -53,7 +53,7 @@ PropertyInfoRecord {
 `;
 
 exports[`getPropertyInfo > gets info for HTML boolean attribute 1`] = `
-PropertyInfoRecord {
+PropertyInfoRecord$1 {
   "acceptsBooleans": true,
   "attributeName": "allowfullscreen",
   "attributeNamespace": null,
@@ -72,7 +72,7 @@ exports[`getPropertyInfo > gets info for SVG attribute with the xlink namespace 
 exports[`getPropertyInfo > gets info for SVG attribute with the xml namespace 1`] = `null`;
 
 exports[`getPropertyInfo > gets info for attribute that exists both in HTML and SVG 1`] = `
-PropertyInfoRecord {
+PropertyInfoRecord$1 {
   "acceptsBooleans": false,
   "attributeName": "tabindex",
   "attributeNamespace": null,
@@ -85,7 +85,7 @@ PropertyInfoRecord {
 `;
 
 exports[`getPropertyInfo > gets info for attributes that accept URLs 1`] = `
-PropertyInfoRecord {
+PropertyInfoRecord$1 {
   "acceptsBooleans": false,
   "attributeName": "xlink:href",
   "attributeNamespace": "http://www.w3.org/1999/xlink",
@@ -98,7 +98,7 @@ PropertyInfoRecord {
 `;
 
 exports[`getPropertyInfo > gets info for attributes that accept URLs 2`] = `
-PropertyInfoRecord {
+PropertyInfoRecord$1 {
   "acceptsBooleans": false,
   "attributeName": "src",
   "attributeNamespace": null,
@@ -110,8 +110,47 @@ PropertyInfoRecord {
 }
 `;
 
+exports[`getPropertyInfo > gets info for blocking attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "blocking",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "blocking",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
+}
+`;
+
+exports[`getPropertyInfo > gets info for credentialless HTML boolean attribute 1`] = `
+{
+  "acceptsBooleans": true,
+  "attributeName": "credentialless",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "credentialless",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 3,
+}
+`;
+
+exports[`getPropertyInfo > gets info for decode attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "decode",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "decode",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
+}
+`;
+
 exports[`getPropertyInfo > gets info for different name attribute 1`] = `
-PropertyInfoRecord {
+PropertyInfoRecord$1 {
   "acceptsBooleans": false,
   "attributeName": "accept-charset",
   "attributeNamespace": null,
@@ -124,7 +163,7 @@ PropertyInfoRecord {
 `;
 
 exports[`getPropertyInfo > gets info for enumerated HTML attribute 1`] = `
-PropertyInfoRecord {
+PropertyInfoRecord$1 {
   "acceptsBooleans": true,
   "attributeName": "contenteditable",
   "attributeNamespace": null,
@@ -137,7 +176,7 @@ PropertyInfoRecord {
 `;
 
 exports[`getPropertyInfo > gets info for enumerated SVG attribute 1`] = `
-PropertyInfoRecord {
+PropertyInfoRecord$1 {
   "acceptsBooleans": true,
   "attributeName": "autoReverse",
   "attributeNamespace": null,
@@ -149,8 +188,99 @@ PropertyInfoRecord {
 }
 `;
 
+exports[`getPropertyInfo > gets info for fetchpriority attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "fetchpriority",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "fetchpriority",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
+}
+`;
+
+exports[`getPropertyInfo > gets info for importance attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "importance",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "importance",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
+}
+`;
+
+exports[`getPropertyInfo > gets info for inert HTML boolean attribute 1`] = `
+{
+  "acceptsBooleans": true,
+  "attributeName": "inert",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "inert",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 3,
+}
+`;
+
+exports[`getPropertyInfo > gets info for loading attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "loading",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "loading",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
+}
+`;
+
+exports[`getPropertyInfo > gets info for popover boolean attribute 1`] = `
+{
+  "acceptsBooleans": true,
+  "attributeName": "popover",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "popover",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 3,
+}
+`;
+
+exports[`getPropertyInfo > gets info for popovertarget attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "popovertarget",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "popovertarget",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
+}
+`;
+
+exports[`getPropertyInfo > gets info for popovertargetaction attribute 1`] = `
+{
+  "acceptsBooleans": false,
+  "attributeName": "popovertargetaction",
+  "attributeNamespace": null,
+  "mustUseProperty": false,
+  "propertyName": "popovertargetaction",
+  "removeEmptyString": false,
+  "sanitizeURL": false,
+  "type": 1,
+}
+`;
+
 exports[`getPropertyInfo > gets info for reserved prop 1`] = `
-PropertyInfoRecord {
+PropertyInfoRecord$1 {
   "acceptsBooleans": false,
   "attributeName": "children",
   "attributeNamespace": null,
