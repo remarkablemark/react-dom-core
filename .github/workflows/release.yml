@@ -2,10 +2,11 @@ name: release
 on:
   workflow_dispatch:
     inputs:
-      dry:
-        description: 'Dry run? (y/N)'
+      dry-run:
+        description: 'Dry run? (Set to false for wet run)'
         required: true
-        default: 'y'
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -46,11 +47,11 @@ jobs:
         run: npm test
 
       - name: Release (dry run)
-        if: contains(github.event.inputs.dry, 'y')
+        if: inputs.dry-run == true
         run: npx lerna version --no-git-tag-version --no-push --yes --loglevel=verbose
 
-      - name: Release
-        if: contains(github.event.inputs.dry, 'N')
+      - name: Release (wet run)
+        if: inputs.dry-run == false
         run: npm run release
         env:
           GH_TOKEN: ${{ github.token }}
