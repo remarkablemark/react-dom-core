@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.1.0](https://github.com/remarkablemark/react-dom-core/compare/react-property%402.0.2...react-property%402.1.0) (2026-12-24)
+
+### Features
+
+- **react-property:** add missing credentialless HTML attribute ([002a155](https://github.com/remarkablemark/react-dom-core/commit/002a1559668d2592e58e2b1cf6a62b7f58e26206))
+- **react-property:** add missing HTML attributes ([b5e8e49](https://github.com/remarkablemark/react-dom-core/commit/b5e8e4917f5c23be999dcbf366147bba67873b04))
+- **react-property:** add missing inert HTML attribute ([7888636](https://github.com/remarkablemark/react-dom-core/commit/7888636c33f76835213a4567f2be9e41d2a0b870))
+
 ## [2.0.2](https://github.com/remarkablemark/react-dom-core/compare/react-property@2.0.1...react-property@2.0.2) (2023-10-22)
 
 ### Build System
