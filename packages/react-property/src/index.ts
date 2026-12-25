@@ -210,7 +210,10 @@ export function getPropertyInfo(name) {
   return getReactDomPropertyInfo(name);
 }
 
-export const possibleStandardNames = Object.assign(
+/**
+ * @type {Record<string, string>}
+ */
+export const possibleStandardNames: Record<string, string> = Object.assign(
   {},
 
   Object.keys(possibleStandardNamesOptimized).reduce(
