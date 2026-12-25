@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.1.1](https://github.com/remarkablemark/react-dom-core/compare/react-property%402.1.0...react-property%402.1.1) (2026-12-25)
+
+### Bug Fixes
+
+- **react-property:** restore the type on `possibleStandardNames` ([#778](https://github.com/remarkablemark/react-dom-core/issues/778)) ([5fd7a5f](https://github.com/remarkablemark/react-dom-core/commit/5fd7a5f1d4d14ec0006abcb84bae5e5ea2543027))
+
 # [2.1.0](https://github.com/remarkablemark/react-dom-core/compare/react-property%402.0.2...react-property%402.1.0) (2026-12-24)
 
 ### Features
