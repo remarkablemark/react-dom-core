@@ -170,7 +170,7 @@ const EXTRA_PROPERTIES = {
 
   popover: PropertyInfoRecord(
     'popover',
-    BOOLEAN,
+    STRING,
     false,
     'popover',
     null,

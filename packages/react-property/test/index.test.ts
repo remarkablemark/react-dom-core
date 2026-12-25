@@ -55,7 +55,7 @@ describe('getPropertyInfo', () => {
     expect(getPropertyInfo('loading')).toMatchSnapshot();
   });
 
-  it('gets info for popover boolean attribute', () => {
+  it('gets info for popover string attribute', () => {
     expect(getPropertyInfo('popover')).toMatchSnapshot();
   });
 

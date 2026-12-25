@@ -240,16 +240,16 @@ exports[`getPropertyInfo > gets info for loading attribute 1`] = `
 }
 `;
 
-exports[`getPropertyInfo > gets info for popover boolean attribute 1`] = `
+exports[`getPropertyInfo > gets info for popover string attribute 1`] = `
 {
-  "acceptsBooleans": true,
+  "acceptsBooleans": false,
   "attributeName": "popover",
   "attributeNamespace": null,
   "mustUseProperty": false,
   "propertyName": "popover",
   "removeEmptyString": false,
   "sanitizeURL": false,
-  "type": 3,
+  "type": 1,
 }
 `;
 
