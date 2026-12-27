@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.1.2](https://github.com/remarkablemark/react-dom-core/compare/react-property%402.1.1...react-property%402.1.2) (2026-12-27)
+
+### Bug Fixes
+
+- **react-property:** preserve popover attribute values ([#779](https://github.com/remarkablemark/react-dom-core/issues/779)) ([a993330](https://github.com/remarkablemark/react-dom-core/commit/a993330e1ed74a8d7e2f8840952cc951ba9a0dab))
+
 ## [2.1.1](https://github.com/remarkablemark/react-dom-core/compare/react-property%402.1.0...react-property%402.1.1) (2026-12-25)
 
 ### Bug Fixes
